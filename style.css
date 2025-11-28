@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+}
+.rocket {
+  display: flex;
+  position: absolute;
+
+  height: 100px;
+  animation-name: rocket;
+  animation-duration: 7s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+}
+.rocket_2 {
+  display: flex;
+  position: absolute;
+
+  height: 100px;
+  animation-name: rocket_2;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+}
+.moon {
+  height: 80px;
+  display: flex;
+  position: relative;
+  animation-name: moon;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  top: 100px;
+}
+.galaxy {
+  margin-bottom: 20px;
+  animation-name: galaxy;
+  animation-duration: 10s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  position: relative;
+  /* left: 285px; */
+}
+
+.sun {
+  height: 150px;
+  display: flex;
+  position: relative;
+  animation-name: sun;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+}
+.earth {
+  height: 100px;
+  display: flex;
+  position: absolute;
+  animation-name: earth;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  right: 40px;
+}
+
+@keyframes sun {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes galaxy {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes rocket {
+  from {
+    left: 0px;
+    top: 100px;
+  }
+  to {
+    left: 1150px;
+    top: 100px;
+  }
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(720deg);
+  }
+}
+@keyframes rocket_2 {
+  from {
+    left: 0px;
+    bottom: 100px;
+  }
+  to {
+    left: 1150px;
+    bottom: 100px;
+  }
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(720deg);
+  }
+}
